@@ -1723,4 +1723,9 @@ FW_VERSIONS = {
       b'\xf1\x00LX2_ SCC -----      1.00 1.00 99110-S8600         ',
     ],
   },
+  CAR.PALISADE_2024: {
+    (Ecu.transmission, 0x7e1, None): [ b'\xf1\x00bcsh8p55  U992\x00\x00\x00\x00\x00\x00SLXTG38NSB\xd0\x01\xcd\xb1' ],
+    (Ecu.engine, 0x7e0, None): [b'LPQNEM___U0B\x00\x00\x00\x00'],
+    (Ecu.transmission, 0x7e1, None): [b'SLXTG38NSB'],
+  },
 }
