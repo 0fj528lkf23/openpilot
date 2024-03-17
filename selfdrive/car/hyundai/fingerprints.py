@@ -1714,6 +1714,7 @@ FW_VERSIONS = {
       b'\xf1\x00LX2 MFC  AT USA LHD 1.00 1.03 99211-S8150 220527',
       b'\xf1\x00ON  MFC  AT USA LHD 1.00 1.00 99211-S9160 230303',
       b'\xf1\x00LX2 MFC  AT USA LHD 1.00 1.00 99211-S8600 230317',
+      b'\xc3\xb1\x00LX2 MFC  AT USA LHD 1.00 1.01 99211-S8600 230817',
     ],
     (Ecu.fwdRadar, 0x7d0, None): [
       b'\xf1\x00LX2_ SCC -----      1.00 1.01 99110-S8150         ',
@@ -1721,6 +1722,21 @@ FW_VERSIONS = {
       b'\xf1\x00LX2_ SCC -----      1.00 1.00 99110-S8150         ',
       b'\xf1\x00ON__ SCC -----      1.00 1.00 99110-S9160         ',
       b'\xf1\x00LX2_ SCC -----      1.00 1.00 99110-S8600         ',
+      b'\xc3\xb1\x00LX2_ SCC -----      1.00 1.00 99110-S8600         ',
+      b'\xc3\xb1\xc2\x8799110S8600\xc3\xb1\x00LX2_ SCC -----      1.00 1.00 99110-S8600         ',
     ],
+    ( Ecu.abs, 0x7d1, None ) : [
+      b'\xc3\xb1\x00LX ESC \x0e 103#\x03} 58910-S8700',
+      b'\xc3\xb1\xc2\x8758910-S8700\xc3\xb1\x00LX ESC \x0e 103#\x03} 58910-S8700',
+    ],
+    ( Ecu.adas, 0x730, None ) : [ b'\xc3\xb1\x00LX2 ADRV 1.00 1.00 230309' ],
+    ( Ecu.cornerRadar, 0x7b7, None ) : [ b'\xc3\xb1\x00LX2 BCW RR 2.00 , 3.00 {\xc2\x81SW#\x02\x11\x03\xc2\x85' ],
+    ( Ecu.engine, 0x7e0, None ) : [ b'LPQNEM___U0B\x00\x00\x00\x00' , b'\xc3\xb1\xc2\x81640U0051\x00\x00\x00\x00\x00\x00\x00\x00' ],
+    ( Ecu.eps, 0x7d4, None ) : [ b'\xc3\xb1\x00LXP MDPS C 1.00 1.00 56310S8620\x00 4LXPC100' ],
+    ( Ecu.parkingAdas, 0x7b1, None ) : [ b'\xc3\xb1\x10LXPB ADAS_PRK ANL 1.01 1.02 99910-S8580' ],
+    ( Ecu.transmission, 0x7e1, None ) : [
+      b'SLXTG38NSB',
+      b'\xc3\xb1\x00bcsh8p55  U992\x00\x00\x00\x00\x00\x00SLXTG38NSB\xc3\x90\x01\xc3\x8d\xc2\xb1',
+      b'\xc3\xb1\xc2\x87LDPVFN484343KF55wxw\xc2\x87\xc2\x98\xc2\x88\xc2\x88\xc2\x88\xc2\x99\xc2\x99\xc2\x99\xc2\x99\xc2\xa9\xc2\x99\xc2\x8a\xc2\x99x\xc2\x88\xc2\x97\xc2\x88\xc2\x89xc2\x8f\xc3\xb6\xc3\xbf\xc2\x89\xc2\xaa\xc2\xaf\xc3\xbf\xc3\xb1\xc2\xbe\xc3\xb1\xc2\x81U992\x00\x00\x00\x00\x00\x00\xc3\xb1\x00bcsh8p55  U992\x00\x00\x00\x00\x00\x00SLXTG38NSB\xc3\x90\x01\xc3\x8d\xc2\xb1' ],
   },
 }
