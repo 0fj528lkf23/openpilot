@@ -47,6 +47,8 @@ def register(show_spinner=False) -> str | None:
     dongle_id = UNREGISTERED_DONGLE_ID
     cloudlog.warning("missing public key")
   elif dongle_id is None:
+    dongle_id = UNREGISTERED_DONGLE_ID
+  elif False:
     if show_spinner:
       spinner = Spinner()
       spinner.update("registering device")
@@ -100,7 +102,7 @@ def register(show_spinner=False) -> str | None:
 
   if dongle_id:
     params.put("DongleId", dongle_id, block=True)
-    set_offroad_alert("Offroad_UnregisteredHardware", (dongle_id == UNREGISTERED_DONGLE_ID) and not PC)
+    set_offroad_alert("Offroad_UnregisteredHardware", False)
   return dongle_id
 
 
